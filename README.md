@@ -151,7 +151,9 @@ The result is sorted by revenue from highest to lowest. Events 101 and 107 both 
 ---
 
 ## Viva Video
-PASTE_VIDEO_LINK_HERE
+[Watch my viva video on Google Drive](https://drive.google.com/drive/folders/1NrHqxyiV9-ga1r-5heHiDZOXnlQXUp1v?usp=sharing)
+
+One video with all four answers in order: Question 1 (primary keys), Question 2 (foreign keys), Question 3 (WHERE and HAVING), Question 4 (INNER JOIN and LEFT JOIN).
 
 ---
 
